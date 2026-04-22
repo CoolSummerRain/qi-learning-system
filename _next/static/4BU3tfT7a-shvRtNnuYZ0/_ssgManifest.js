@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fflashcard\u002F[chapterId]","\u002Flearn\u002F[chapterId]","\u002Fquiz\u002F[chapterId]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
